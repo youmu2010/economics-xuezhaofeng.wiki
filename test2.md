@@ -4,7 +4,7 @@
 我有 __下划线了__
 
 
-[[my internal link|internal-ref]]
+[[跳转到内部文件bbb|bbb]]
 
 
 * 11
